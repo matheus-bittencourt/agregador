@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-11-28T01:17:52+00:00",
+ "generated_at": "2026-11-28T19:49:09+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
+   "d": "2026-11-28"
+  },
   {
    "t": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
@@ -24,16 +29,6 @@
    "t": "Lula e Cleitinho debatem negociação de dívida de Minas Gerais",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-e-cleitinho-debatem-negociacao-de-divida-de-minas-gerais",
    "d": "2026-11-26"
-  },
-  {
-   "t": "Projeto de regulação das big techs será votado na próxima semana",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/projeto-de-regulacao-das-big-techs-sera-votado-na-proxima-semana",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Lula sanciona ajuste fiscal aprovado no Congresso",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-sanciona-ajuste-fiscal-aprovado-no-congresso",
-   "d": "2026-11-24"
   }
  ]
 }

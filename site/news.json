@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-01T06:37:34+00:00",
+ "generated_at": "2026-12-02T05:36:42+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira",
+   "d": "2026-12-01"
+  },
   {
    "t": "Lula entrega títulos de domínio a 17 comunidades quilombolas",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-entrega-titulos-de-dominio-17-comunidades-quilombolas",
@@ -38,11 +43,6 @@
   {
    "t": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-   "d": "2026-11-27"
-  },
-  {
-   "t": "Lula quer espaço de lazer e atenção para idosos",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-quer-espaco-de-lazer-e-atencao-para-idosos",
    "d": "2026-11-27"
   }
  ]

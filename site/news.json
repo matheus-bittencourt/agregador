@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-02T05:36:42+00:00",
+ "generated_at": "2026-12-03T06:48:35+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula envia ao Congresso PL sobre empresas ligadas a facções criminosas",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-envia-ao-congresso-pl-sobre-empresas-ligadas-faccoes-criminosas",
+   "d": "2026-12-02"
+  },
   {
    "t": "Lula vai ao velório do ex-presidente do Senado Eunício Oliveira",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira",
@@ -24,26 +29,6 @@
    "t": "Deputada pagará R$ 100 mil para encerrar ação sobre assédio eleitoral",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/deputada-pagara-r-100-mil-para-encerrar-acao-sobre-assedio-eleitoral",
    "d": "2026-11-30"
-  },
-  {
-   "t": "Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Morre Eunício Oliveira, deputado federal e ex-presidente do Senado",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Lula pede desculpas por fala sobre saúde de Fernando Henrique Cardoso",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-pede-desculpa-por-fala-sobre-saude-de-fernando-henrique-cardoso",
-   "d": "2026-11-28"
-  },
-  {
-   "t": "STF: Dino suspende emendas parlamentares de Flávio Bolsonaro",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/stf-dino-suspende-emendas-parlamentares-de-flavio-bolsonaro",
-   "d": "2026-11-27"
   }
  ]
 }

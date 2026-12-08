@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-06T21:43:23+00:00",
+ "generated_at": "2026-12-08T17:58:42+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Comissão pode votar parecer que reduz maioridade penal nesta terça",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-pode-votar-parecer-que-reduz-maioridade-penal-nesta-terca",
+   "d": "2026-12-08"
+  },
   {
    "t": "Lula diz que Brasil nunca esteve tão preparado para enfrentar El Niño",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-brasil-nunca-esteve-tao-preparado-para-enfrentar-el-nino",
@@ -38,11 +43,6 @@
   {
    "t": "TSE aprova contas da campanha eleitoral da chapa de Lula e Alckmin",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-contas-da-campanha-eleitoral-da-chapa-de-lula-e-alckmin",
-   "d": "2026-12-04"
-  },
-  {
-   "t": "Lula recebe prêmio no Uruguai e fala em derrotar a extrema-direita",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-recebe-premio-no-uruguai-e-fala-em-derrotar-extrema-direita",
    "d": "2026-12-04"
   }
  ]

@@ -1,8 +1,24 @@
 {
- "generated_at": "2026-12-10T07:29:21+00:00",
+ "generated_at": "2026-12-11T01:21:55+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
- "itens": []
+ "itens": [
+  {
+   "t": "Lula diz que enviará projeto para regular supersalários de servidores",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "Lula e Alckmin são diplomados para novo mandato presidencial",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
+   "d": "2026-12-10"
+  },
+  {
+   "t": "Senado aprova regulação do streaming, que vai à sanção presidencial",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
+   "d": "2026-12-10"
+  }
+ ]
 }

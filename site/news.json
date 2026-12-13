@@ -1,10 +1,20 @@
 {
- "generated_at": "2026-12-11T17:54:38+00:00",
+ "generated_at": "2026-12-13T01:55:26+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula contesta pedidos de adiamento da escala 5x2",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+   "d": "2026-12-12"
+  },
+  {
+   "t": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
+   "d": "2026-12-12"
+  },
   {
    "t": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
@@ -18,11 +28,6 @@
   {
    "t": "Lula e Alckmin são diplomados para novo mandato presidencial",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
-   "d": "2026-12-10"
-  },
-  {
-   "t": "Senado aprova regulação do streaming, que vai à sanção presidencial",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-regulacao-do-streaming-que-vai-sancao-presidencial",
    "d": "2026-12-10"
   }
  ]

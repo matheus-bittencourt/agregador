@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-13T01:55:26+00:00",
+ "generated_at": "2026-12-16T22:58:30+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
+   "d": "2026-12-16"
+  },
   {
    "t": "Lula contesta pedidos de adiamento da escala 5x2",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
@@ -19,16 +24,6 @@
    "t": "Ajuste Fiscal: Câmara conclui votação de projeto que taxa big techs",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
    "d": "2026-12-11"
-  },
-  {
-   "t": "Lula diz que enviará projeto para regular supersalários de servidores",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
-   "d": "2026-12-10"
-  },
-  {
-   "t": "Lula e Alckmin são diplomados para novo mandato presidencial",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
-   "d": "2026-12-10"
   }
  ]
 }

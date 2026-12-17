@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-17T05:26:07+00:00",
+ "generated_at": "2026-12-17T18:53:56+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "TSE aprova registro de federação partidária formada por PSB e PDT",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
+   "d": "2026-12-17"
+  },
   {
    "t": "Câmara aprova Estatuto do Aprendiz; texto vai à sanção presidencial",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-estatuto-do-aprendiz-texto-vai-sancao-presidencial",
@@ -13,11 +18,6 @@
   {
    "t": "Lula contesta pedidos de adiamento da escala 5x2",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
-   "d": "2026-12-12"
-  },
-  {
-   "t": "Lula defende aprovação de ajuste fiscal e nega redução de benefícios",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
    "d": "2026-12-12"
   }
  ]

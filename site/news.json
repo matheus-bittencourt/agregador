@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-18T18:43:13+00:00",
+ "generated_at": "2026-12-18T23:28:45+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
+   "d": "2026-12-18"
+  },
   {
    "t": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
@@ -18,11 +23,6 @@
   {
    "t": "CMO aprova Orçamento de 2027; texto será votado ainda hoje no plenário",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/cmo-aprova-orcamento-de-2027-texto-sera-votado-ainda-hoje-no-plenario",
-   "d": "2026-12-17"
-  },
-  {
-   "t": "TSE aprova registro de federação partidária formada por PSB e PDT",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/tse-aprova-registro-de-federacao-partidaria-formada-por-psb-e-pdt",
    "d": "2026-12-17"
   }
  ]

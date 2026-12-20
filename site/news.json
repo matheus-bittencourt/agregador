@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-20T19:53:15+00:00",
+ "generated_at": "2026-12-20T23:16:22+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula",
+   "d": "2026-12-20"
+  },
   {
    "t": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-reprova-submissao-lideres-estrangeiros-e-propoe-bloco-regional",
@@ -28,11 +33,6 @@
   {
    "t": "Lula participa de Natal dos Catadores e Catadoras em São Paulo",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-participa-de-natal-dos-catadores-e-catadoras-em-sao-paulo",
-   "d": "2026-12-18"
-  },
-  {
-   "t": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
    "d": "2026-12-18"
   }
  ]

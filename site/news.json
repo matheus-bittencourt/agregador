@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-25T05:29:46+00:00",
+ "generated_at": "2026-12-26T18:43:02+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+   "d": "2026-12-26"
+  },
   {
    "t": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
@@ -34,11 +39,6 @@
    "t": "Planalto afirma que segurança para a posse de Lula está garantida",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida",
    "d": "2026-12-23"
-  },
-  {
-   "t": "Ministro defende frente ampla com lealdade a Lula no Congresso",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministro-defende-frente-ampla-com-lealdade-lula-no-congresso",
-   "d": "2026-12-22"
   }
  ]
 }

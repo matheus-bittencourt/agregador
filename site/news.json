@@ -1,10 +1,20 @@
 {
- "generated_at": "2026-12-30T20:39:21+00:00",
+ "generated_at": "2026-12-31T02:21:40+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Lula diz que buscará posto para Marina Silva a nível internacional",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
+   "d": "2026-12-30"
+  },
+  {
+   "t": "Lula anuncia mais 21 nomes para compor ministério; veja lista completa",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa",
+   "d": "2026-12-30"
+  },
   {
    "t": "Brasília terá dois pontos facultativos por causa da posse presidencial",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/brasilia-tera-dois-pontos-facultativos-por-causa-da-posse-presidencial",
@@ -23,11 +33,6 @@
   {
    "t": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
-   "d": "2026-12-23"
-  },
-  {
-   "t": "Lula assina indulto de Natal que exclui crimes contra a democracia",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-assina-indulto-de-natal-que-exclui-crimes-contra-a-democracia",
    "d": "2026-12-23"
   }
  ]

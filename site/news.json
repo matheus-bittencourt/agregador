@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-31T02:21:40+00:00",
+ "generated_at": "2027-01-01T21:13:40+00:00",
  "fonte": {
   "nome": "Agência Brasil (EBC)",
   "url": "https://agenciabrasil.ebc.com.br/politica"
  },
  "itens": [
+  {
+   "t": "Gaúchos pedalam 2 mil km do RS ao DF para acompanhar a posse de Lula",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2027-01/gauchos-pedalam-2-mil-km-do-rs-ao-df-para-acompanhar-posse-de-lula",
+   "d": "2027-01-01"
+  },
   {
    "t": "Lula diz que buscará posto para Marina Silva a nível internacional",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional",
@@ -29,11 +34,6 @@
    "t": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
    "d": "2026-12-24"
-  },
-  {
-   "t": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
-   "d": "2026-12-23"
   }
  ]
 }
